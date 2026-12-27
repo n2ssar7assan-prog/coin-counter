@@ -5,7 +5,7 @@ and a shared evaluation.
 
 ```
                       ┌──────────────────────────────────────────┐
-  image file  ───────►│ Hassan Ahmed: preprocessing                  │
+  image file  ───────►│ Member 1: preprocessing                  │
                       │ grayscale → flatten → blur → threshold    │
                       └───────────────────┬──────────────────────┘
                                           │ binary mask

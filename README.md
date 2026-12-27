@@ -715,7 +715,7 @@ The whole test set, with the measured count next to the true count:
 
 ## 5. Teamwork and task distribution (3 marks)
 
-The project is split into five technical roles. **Hassan Ahmed is the Team Leader.**
+The project is split into five technical roles. **Member 1 is Hassan Ahmed, the
 team lead.** Members 2 to 5 are placeholders: replace them with the real team
 members' names, and adjust the share column to what actually happened. No name
 and no contribution has been invented here.
@@ -736,7 +736,7 @@ team_members/
 
 | Member | Role | Computer vision techniques they own | Modules and functions in this codebase | Share |
 |---|---|---|---|---|
-| Hassan Ahmed - Team Leader | Preprocessing and integration | Grayscale conversion, Gaussian and median filtering, histogram processing, Otsu thresholding, illumination flattening, polarity handling, pipeline architecture and final verification | `team_members/member_1_team_leader/preprocessing/grayscale.py` (`load_image`, `to_gray`); `preprocessing/filtering.py` (`blur`); `preprocessing/thresholding.py` (`estimate_background`, `flatten_illumination`, `ensure_foreground_polarity`, `threshold`); `integration/params.py` (`Params`, `Params.area_limits`); `integration/pipeline.py` (`preprocess`, `preprocess_with_params`); `src/pipeline.py` (wiring of the three methods); `main.py`, `app.py` | 20% |
+| Member 1 (team lead) | Preprocessing and integration | Grayscale conversion, Gaussian and median filtering, histogram processing, Otsu thresholding, illumination flattening, polarity handling, pipeline architecture and final verification | `team_members/member_1_team_leader/preprocessing/grayscale.py` (`load_image`, `to_gray`); `preprocessing/filtering.py` (`blur`); `preprocessing/thresholding.py` (`estimate_background`, `flatten_illumination`, `ensure_foreground_polarity`, `threshold`); `integration/params.py` (`Params`, `Params.area_limits`); `integration/pipeline.py` (`preprocess`, `preprocess_with_params`); `src/pipeline.py` (wiring of the three methods); `main.py`, `app.py` | 20% |
 | Member 2 | Edge detection | Sobel operator, Prewitt operator, gradient magnitude and direction, Canny (all five stages), median-based threshold selection, edge-map closing, boundary-agreement analysis | `team_members/member_2_edge_detection/sobel/sobel.py` (`gradients`, `magnitude`, `direction`, `edge_strength`); `prewitt/prewitt.py` (`gradients`, `magnitude`, `edge_strength`); `canny/canny.py` (`canny_edges`, `auto_canny_thresholds`, `edge_mask`, `boundary_agreement`) | 20% |
 | Member 3 | Morphological processing | Erosion and dilation, opening and closing, structuring-element choice, hole filling, morphological boundaries, distance transform, local-maximum detection, touching-coin splitting | `team_members/member_3_morphology/erosion_dilation/morphology_ops.py` (`structuring_element`, `erode`, `dilate`, `dilate_with_kernel`, `gradient`, `internal_boundary`, `external_boundary`); `opening_closing/cleaning.py` (`opening`, `closing`, `clean_mask`, `fill_holes`); `distance_transform/splitting.py` (`distance_map`, `local_maxima`, `find_peaks`, `split_touching`, `estimate_coin_radius`) | 20% |
 | Member 4 | Coin detection and shape analysis | findContours, connected components, contour area, convex hull, solidity, circularity, moments and centroid, coin boundary detection, Hough circles | `team_members/member_4_coin_detection/contours/contours.py` (`find_contours`, `contour_mask`, `find_coin_contours`); `connected_components/components.py` (`remove_border_objects`); `shape_analysis/shape.py` (`area`, `hull_area`, `solidity`, `circularity`, `is_plausible_coin`, `looks_like_several_coins`); `moments/moments.py` (`centroid`, `area_from_moments`, `orientation`); `hough.py` (`detect_hough_circles`); `detection.py` (`Detection`, `DetectionResult`) | 20% |
@@ -748,7 +748,7 @@ is what the rubric is asking for.
 
 ### 5.2 What each member contributed, in their own terms
 
-**Hassan Ahmed - preprocessing and integration.** Owns the path from a colour
+**Member 1 - preprocessing and integration.** Owns the path from a colour
 photograph to a binary mask, and owns the architecture. The two decisions worth
 defending are the illumination flattening (divide the image by a heavily blurred
 copy of itself, so a shadow no longer pushes one side of the photograph across a
@@ -794,7 +794,7 @@ hand.
 
 ### 5.3 Viva preparation per member
 
-**Hassan Ahmed - preprocessing and integration**
+**Member 1 - preprocessing and integration**
 
 1. Walk the pipeline from photograph to mask, naming the operation and the
    parameter at each step.

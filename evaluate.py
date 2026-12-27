@@ -95,7 +95,7 @@ def summarise_by_method(details):
 
 
 def summary_table(summary):
-    lines = ["| Method | Exact counts | Exact rate | MAE | Count Accuracy | Precision | Recall | F1 |",
+    lines = ["| Method | Exact counts | Exact rate | MAE | Accuracy | Precision | Recall | F1 |",
              "|---|---|---|---|---|---|---|---|"]
     for method in ("contour", "blob", "hough"):
         entry = summary[method]
@@ -249,20 +249,10 @@ def main():
                   summary_table(real_summary), "",
                   evaluation.markdown_table(real_details, "### Per-image counts (real photo)")]
     lines += ["## Ablation: what each stage contributes", "",
-              "| Variant | Exact counts | MAE | Count Accuracy |", "|---|---|---|---|"]
+              "| Variant | Exact counts | MAE | Accuracy |", "|---|---|---|---|"]
     for row in ablation:
         lines.append(f"| {row['variant']} | {row['exact']}/{row['images']} | "
                      f"{row['mae']:.2f} | {row['accuracy']*100:.1f}% |")
-    lines += [
-        "",
-        "### Evaluation metric",
-        "",
-        "Count Accuracy = (1 - total absolute counting error / total ground-truth coins) percent.",
-        "This is a counting-specific metric, not conventional classification accuracy. "
-        "It can be negative when total counting error exceeds the total number of ground-truth coins.",
-        "MAE = mean absolute counting error per image.",
-        ""
-    ]
     (RESULTS / "results_summary.md").write_text("\n".join(lines) + "\n", encoding="utf-8")
 
     save_figures()

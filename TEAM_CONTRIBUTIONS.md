@@ -4,7 +4,7 @@ Five roles, five folders under `team_members/`, and every technique in exactly
 one place. This file is the index: who owns what, where it lives, and how to
 check it.
 
-**Hassan Ahmed is the Team Leader.** Members 2 to 5 are placeholders -
+**Member 1 is Hassan Ahmed, the team lead.** Members 2 to 5 are placeholders -
 replace them with the real names before submitting. No name and no contribution
 has been invented here, and the 20% shares are an equal baseline, not a
 measurement.
@@ -13,7 +13,7 @@ measurement.
 
 | Member | Role | Folder | Detailed record |
 |---|---|---|---|
-| Hassan Ahmed | Preprocessing and integration | `team_members/member_1_team_leader/` | [README](team_members/member_1_team_leader/README.md) |
+| Member 1 | Preprocessing and integration | `team_members/member_1_team_leader/` | [README](team_members/member_1_team_leader/README.md) |
 | Member 2 | Edge detection | `team_members/member_2_edge_detection/` | [README](team_members/member_2_edge_detection/README.md) |
 | Member 3 | Morphological processing | `team_members/member_3_morphology/` | [README](team_members/member_3_morphology/README.md) |
 | Member 4 | Coin detection and shape analysis | `team_members/member_4_coin_detection/` | [README](team_members/member_4_coin_detection/README.md) |
@@ -27,7 +27,7 @@ the file-level map and the submission checklist.
 
 | Member | Files | Key entry points |
 |---|---|---|
-| Hassan Ahmed | `preprocessing/grayscale.py`, `preprocessing/filtering.py`, `preprocessing/thresholding.py`, `integration/params.py`, `integration/pipeline.py`, plus `src/pipeline.py`, `main.py`, `app.py` | `preprocess`, `preprocess_with_params`, `Params` |
+| Member 1 | `preprocessing/grayscale.py`, `preprocessing/filtering.py`, `preprocessing/thresholding.py`, `integration/params.py`, `integration/pipeline.py`, plus `src/pipeline.py`, `main.py`, `app.py` | `preprocess`, `preprocess_with_params`, `Params` |
 | Member 2 | `sobel/sobel.py`, `prewitt/prewitt.py`, `canny/canny.py` | `sobel.edge_strength`, `prewitt.edge_strength`, `canny.canny_edges`, `canny.auto_canny_thresholds` |
 | Member 3 | `erosion_dilation/morphology_ops.py`, `opening_closing/cleaning.py`, `distance_transform/splitting.py` | `clean_mask`, `fill_holes`, `split_touching`, `estimate_coin_radius` |
 | Member 4 | `contours/contours.py`, `connected_components/components.py`, `shape_analysis/shape.py`, `moments/moments.py`, `hough.py`, `detection.py` | `find_coin_contours`, `solidity`, `centroid`, `detect_hough_circles` |
@@ -37,8 +37,8 @@ the file-level map and the submission checklist.
 
 | Question | Owner | Where the answer lives |
 |---|---|---|
-| Why is the image flattened before thresholding? | Hassan Ahmed | `thresholding.flatten_illumination`, README 2.3 and 4.5 |
-| Why Otsu and not adaptive thresholding? | Hassan Ahmed | `thresholding.threshold`, README 4.5 (ablation) |
+| Why is the image flattened before thresholding? | Member 1 | `thresholding.flatten_illumination`, README 2.3 and 4.5 |
+| Why Otsu and not adaptive thresholding? | Member 1 | `thresholding.threshold`, README 4.5 (ablation) |
 | What does Canny do that Sobel does not? | Member 2 | `canny.canny_edges`, README 3.9 |
 | Why is solidity the most useful descriptor? | Member 4 | `shape.solidity`, README 3.5 |
 | How are touching coins separated? | Member 3 | `splitting.split_touching`, README 3.6 |
@@ -53,7 +53,7 @@ the file-level map and the submission checklist.
   instead of each defining their own; the area limits exist only as
   `Params.area_limits`; the coin radius is estimated once in
   `splitting.estimate_coin_radius` and used by all three detection methods.
-* Member modules import downwards only: Member 4 imports Member 3 and Hassan Ahmed's
+* Member modules import downwards only: Member 4 imports Member 3 and Member 1's
   preprocessing, Member 5 imports Member 4's result types, and `src/pipeline.py`
   imports all of them. There is no circular import and no copy of a function.
 * `src/pipeline.py`, `main.py`, `app.py` and `evaluate.py` all go through the

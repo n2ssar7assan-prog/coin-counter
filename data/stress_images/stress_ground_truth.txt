@@ -1,0 +1,7 @@
+Stress set - deliberately hard cases, outside the graded 15-image set
+Each line: <file> | true number of coins | what makes it hard
+
+stress_01_low_contrast.png | 3 | Three bronze coins on light oak: the coin tone and the table tone nearly match.
+stress_02_frame_edge.png | 5 | Five coins, three of them cut by the frame edge.
+stress_03_polished.png | 3 | Three polished coins under harsh side light: the specular highlight is brighter than the surface.
+stress_04_heavy_overlap.png | 4 | Four coins in a 55 percent overlap chain: only slivers of three coins are visible.

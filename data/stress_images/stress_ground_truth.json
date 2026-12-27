@@ -1,0 +1,101 @@
+{
+  "stress_01_low_contrast.png": {
+    "count": 3,
+    "coins": [
+      {
+        "x": 240.0,
+        "y": 240.0,
+        "radius": 33.0
+      },
+      {
+        "x": 420.0,
+        "y": 250.0,
+        "radius": 34.0
+      },
+      {
+        "x": 330.0,
+        "y": 370.0,
+        "radius": 32.0
+      }
+    ],
+    "note": "Three bronze coins on light oak: the coin tone and the table tone nearly match."
+  },
+  "stress_02_frame_edge.png": {
+    "count": 5,
+    "coins": [
+      {
+        "x": 30.0,
+        "y": 120.0,
+        "radius": 38.0
+      },
+      {
+        "x": 690.0,
+        "y": 300.0,
+        "radius": 38.0
+      },
+      {
+        "x": 360.0,
+        "y": 270.0,
+        "radius": 38.0
+      },
+      {
+        "x": 360.0,
+        "y": 10.0,
+        "radius": 38.0
+      },
+      {
+        "x": 200.0,
+        "y": 420.0,
+        "radius": 38.0
+      }
+    ],
+    "note": "Five coins, three of them cut by the frame edge."
+  },
+  "stress_03_polished.png": {
+    "count": 3,
+    "coins": [
+      {
+        "x": 220.0,
+        "y": 260.0,
+        "radius": 37.0
+      },
+      {
+        "x": 380.0,
+        "y": 250.0,
+        "radius": 36.0
+      },
+      {
+        "x": 540.0,
+        "y": 270.0,
+        "radius": 38.0
+      }
+    ],
+    "note": "Three polished coins under harsh side light: the specular highlight is brighter than the surface."
+  },
+  "stress_04_heavy_overlap.png": {
+    "count": 4,
+    "coins": [
+      {
+        "x": 260.0,
+        "y": 280.0,
+        "radius": 40.0
+      },
+      {
+        "x": 300.0,
+        "y": 300.0,
+        "radius": 40.0
+      },
+      {
+        "x": 340.0,
+        "y": 320.0,
+        "radius": 40.0
+      },
+      {
+        "x": 380.0,
+        "y": 340.0,
+        "radius": 40.0
+      }
+    ],
+    "note": "Four coins in a 55 percent overlap chain: only slivers of three coins are visible."
+  }
+}

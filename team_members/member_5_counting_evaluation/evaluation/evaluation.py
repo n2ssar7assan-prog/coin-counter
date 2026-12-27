@@ -86,8 +86,8 @@ def markdown_table(rows, caption, methods=("contour", "blob", "hough")):
             if entry is None:
                 cells.append("-")
             else:
-                mark = "" if entry["error"] == 0 else (" +" if entry["error"] > 0 else " -")
+                mark = "" if entry["error"] == 0 else (" *" if entry["error"] > 0 else " †")
                 cells.append(f"{entry['predicted']}{mark}")
         lines.append(f"| `{image}` | {truth} | " + " | ".join(cells) + " |")
-    lines += ["", "`+` over-count, `-` under-count.", ""]
+    lines += ["", "`*` over-count, `†` under-count.", ""]
     return "\n".join(lines)

@@ -1,0 +1,7 @@
+{
+  "coins_skimage.png": {
+    "count": 24,
+    "coins": [],
+    "note": "The real coin photograph shipped with scikit-image and used in the course notebooks (data.coins()). 24 coins, several of them touching. No per-coin centre list is published with the image, so only the count is scored."
+  }
+}

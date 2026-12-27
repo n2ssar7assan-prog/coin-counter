@@ -1,8 +1,8 @@
-# Hassan Ahmed - Team lead: preprocessing and integration
+# Member 1 - Team lead: preprocessing and integration
 
 ## Responsibility
 
-Hassan Ahmed owns everything that happens to the image before a coin is looked for,
+Member 1 owns everything that happens to the image before a coin is looked for,
 and owns the integration of the whole system: the shared configuration, the
 preprocessing chain, the architecture, and the final verification that the
 modules work together.
