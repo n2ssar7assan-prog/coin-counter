@@ -1,0 +1,552 @@
+{
+  "test_01_single_coin.png": {
+    "count": 1,
+    "coins": [
+      {
+        "x": 360.0,
+        "y": 270.0,
+        "radius": 40.0
+      }
+    ],
+    "note": "One coin, even lighting, plain paper: the simplest case."
+  },
+  "test_02_two_separated.png": {
+    "count": 2,
+    "coins": [
+      {
+        "x": 250.0,
+        "y": 250.0,
+        "radius": 36.0
+      },
+      {
+        "x": 480.0,
+        "y": 300.0,
+        "radius": 34.0
+      }
+    ],
+    "note": "Two separated coins on a left-to-right lighting gradient."
+  },
+  "test_03_grid_nine.png": {
+    "count": 9,
+    "coins": [
+      {
+        "x": 180.0,
+        "y": 150.0,
+        "radius": 30.0
+      },
+      {
+        "x": 360.0,
+        "y": 150.0,
+        "radius": 30.0
+      },
+      {
+        "x": 540.0,
+        "y": 150.0,
+        "radius": 30.0
+      },
+      {
+        "x": 180.0,
+        "y": 280.0,
+        "radius": 30.0
+      },
+      {
+        "x": 360.0,
+        "y": 280.0,
+        "radius": 30.0
+      },
+      {
+        "x": 540.0,
+        "y": 280.0,
+        "radius": 30.0
+      },
+      {
+        "x": 180.0,
+        "y": 410.0,
+        "radius": 30.0
+      },
+      {
+        "x": 360.0,
+        "y": 410.0,
+        "radius": 30.0
+      },
+      {
+        "x": 540.0,
+        "y": 410.0,
+        "radius": 30.0
+      }
+    ],
+    "note": "Nine coins in a 3x3 grid on a dark desk mat: many well-separated objects."
+  },
+  "test_04_row_five.png": {
+    "count": 5,
+    "coins": [
+      {
+        "x": 101.05177307128906,
+        "y": 270.35797119140625,
+        "radius": 32.0
+      },
+      {
+        "x": 225.07847595214844,
+        "y": 268.7569580078125,
+        "radius": 32.0
+      },
+      {
+        "x": 349.45166015625,
+        "y": 267.1514587402344,
+        "radius": 30.0
+      },
+      {
+        "x": 474.17279052734375,
+        "y": 265.54144287109375,
+        "radius": 29.0
+      },
+      {
+        "x": 599.2432861328125,
+        "y": 263.92694091796875,
+        "radius": 29.0
+      }
+    ],
+    "note": "Five coins in a straight row on wood, uneven lighting, shot at a slight camera angle."
+  },
+  "test_05_scatter_seven.png": {
+    "count": 7,
+    "coins": [
+      {
+        "x": 180.0,
+        "y": 160.0,
+        "radius": 31.0
+      },
+      {
+        "x": 330.0,
+        "y": 210.0,
+        "radius": 32.0
+      },
+      {
+        "x": 500.0,
+        "y": 150.0,
+        "radius": 33.0
+      },
+      {
+        "x": 230.0,
+        "y": 330.0,
+        "radius": 33.0
+      },
+      {
+        "x": 420.0,
+        "y": 340.0,
+        "radius": 30.0
+      },
+      {
+        "x": 590.0,
+        "y": 300.0,
+        "radius": 31.0
+      },
+      {
+        "x": 130.0,
+        "y": 430.0,
+        "radius": 29.0
+      }
+    ],
+    "note": "Seven randomly scattered coins on fabric under a spotlight."
+  },
+  "test_06_touching_pair.png": {
+    "count": 2,
+    "coins": [
+      {
+        "x": 300.0,
+        "y": 270.0,
+        "radius": 38.0
+      },
+      {
+        "x": 377.0,
+        "y": 272.0,
+        "radius": 38.0
+      }
+    ],
+    "note": "Two coins almost touching (about 1 px gap): the mask merges them into one blob."
+  },
+  "test_07_touching_row_six.png": {
+    "count": 6,
+    "coins": [
+      {
+        "x": 105.0,
+        "y": 260.0,
+        "radius": 30.0
+      },
+      {
+        "x": 166.0,
+        "y": 260.0,
+        "radius": 30.0
+      },
+      {
+        "x": 227.0,
+        "y": 260.0,
+        "radius": 30.0
+      },
+      {
+        "x": 288.0,
+        "y": 260.0,
+        "radius": 30.0
+      },
+      {
+        "x": 349.0,
+        "y": 260.0,
+        "radius": 30.0
+      },
+      {
+        "x": 410.0,
+        "y": 260.0,
+        "radius": 30.0
+      }
+    ],
+    "note": "Six coins in a tight row, each 1-3 px from its neighbour: one long merged blob."
+  },
+  "test_08_overlapping_pair.png": {
+    "count": 2,
+    "coins": [
+      {
+        "x": 300.0,
+        "y": 260.0,
+        "radius": 40.0
+      },
+      {
+        "x": 355.0,
+        "y": 285.0,
+        "radius": 40.0
+      }
+    ],
+    "note": "Two coins genuinely overlapping (about 20 px of a 40 px radius), polished metal under harsh side light."
+  },
+  "test_09_overlapping_chain.png": {
+    "count": 3,
+    "coins": [
+      {
+        "x": 240.0,
+        "y": 270.0,
+        "radius": 34.0
+      },
+      {
+        "x": 290.0,
+        "y": 288.0,
+        "radius": 33.0
+      },
+      {
+        "x": 340.0,
+        "y": 270.0,
+        "radius": 32.0
+      }
+    ],
+    "note": "Three heavily overlapping coins in a chain on a dark mat, low light."
+  },
+  "test_10_cluster_twelve.png": {
+    "count": 12,
+    "coins": [
+      {
+        "x": 200.0,
+        "y": 180.0,
+        "radius": 29.0
+      },
+      {
+        "x": 262.0,
+        "y": 196.0,
+        "radius": 26.0
+      },
+      {
+        "x": 324.0,
+        "y": 182.0,
+        "radius": 29.0
+      },
+      {
+        "x": 196.0,
+        "y": 246.0,
+        "radius": 26.0
+      },
+      {
+        "x": 258.0,
+        "y": 262.0,
+        "radius": 26.0
+      },
+      {
+        "x": 322.0,
+        "y": 248.0,
+        "radius": 27.0
+      },
+      {
+        "x": 388.0,
+        "y": 232.0,
+        "radius": 30.0
+      },
+      {
+        "x": 452.0,
+        "y": 210.0,
+        "radius": 26.0
+      },
+      {
+        "x": 240.0,
+        "y": 330.0,
+        "radius": 26.0
+      },
+      {
+        "x": 306.0,
+        "y": 348.0,
+        "radius": 29.0
+      },
+      {
+        "x": 420.0,
+        "y": 320.0,
+        "radius": 30.0
+      },
+      {
+        "x": 520.0,
+        "y": 280.0,
+        "radius": 28.0
+      }
+    ],
+    "note": "Twelve coins in a loose cluster on fabric, several pairs almost touching."
+  },
+  "test_11_grid_fifteen.png": {
+    "count": 15,
+    "coins": [
+      {
+        "x": 130.0,
+        "y": 130.0,
+        "radius": 26.0
+      },
+      {
+        "x": 245.0,
+        "y": 130.0,
+        "radius": 26.0
+      },
+      {
+        "x": 360.0,
+        "y": 130.0,
+        "radius": 26.0
+      },
+      {
+        "x": 475.0,
+        "y": 130.0,
+        "radius": 26.0
+      },
+      {
+        "x": 590.0,
+        "y": 130.0,
+        "radius": 26.0
+      },
+      {
+        "x": 130.0,
+        "y": 270.0,
+        "radius": 26.0
+      },
+      {
+        "x": 245.0,
+        "y": 270.0,
+        "radius": 26.0
+      },
+      {
+        "x": 360.0,
+        "y": 270.0,
+        "radius": 26.0
+      },
+      {
+        "x": 475.0,
+        "y": 270.0,
+        "radius": 26.0
+      },
+      {
+        "x": 590.0,
+        "y": 270.0,
+        "radius": 26.0
+      },
+      {
+        "x": 130.0,
+        "y": 410.0,
+        "radius": 26.0
+      },
+      {
+        "x": 245.0,
+        "y": 410.0,
+        "radius": 26.0
+      },
+      {
+        "x": 360.0,
+        "y": 410.0,
+        "radius": 26.0
+      },
+      {
+        "x": 475.0,
+        "y": 410.0,
+        "radius": 26.0
+      },
+      {
+        "x": 590.0,
+        "y": 410.0,
+        "radius": 26.0
+      }
+    ],
+    "note": "Fifteen coins in a 5x3 grid: the largest count in the set."
+  },
+  "test_12_four_large.png": {
+    "count": 4,
+    "coins": [
+      {
+        "x": 230.65562438964844,
+        "y": 183.4008026123047,
+        "radius": 46.0
+      },
+      {
+        "x": 504.90771484375,
+        "y": 183.16506958007812,
+        "radius": 46.0
+      },
+      {
+        "x": 240.12652587890625,
+        "y": 370.34674072265625,
+        "radius": 47.0
+      },
+      {
+        "x": 509.483154296875,
+        "y": 366.74310302734375,
+        "radius": 47.0
+      }
+    ],
+    "note": "Four large coins on a tiled surface, strong brightness gradient, slight camera angle."
+  },
+  "test_13_six_dim.png": {
+    "count": 6,
+    "coins": [
+      {
+        "x": 190.0,
+        "y": 200.0,
+        "radius": 32.0
+      },
+      {
+        "x": 340.0,
+        "y": 190.0,
+        "radius": 33.0
+      },
+      {
+        "x": 490.0,
+        "y": 210.0,
+        "radius": 30.0
+      },
+      {
+        "x": 250.0,
+        "y": 350.0,
+        "radius": 32.0
+      },
+      {
+        "x": 400.0,
+        "y": 360.0,
+        "radius": 32.0
+      },
+      {
+        "x": 550.0,
+        "y": 340.0,
+        "radius": 30.0
+      }
+    ],
+    "note": "Six coins in dim light on a dark mat: low contrast, soft focus, heavy sensor noise."
+  },
+  "test_14_spotlight_eight.png": {
+    "count": 8,
+    "coins": [
+      {
+        "x": 519.0430297851562,
+        "y": 281.0986633300781,
+        "radius": 29.0
+      },
+      {
+        "x": 477.04205322265625,
+        "y": 385.13397216796875,
+        "radius": 31.0
+      },
+      {
+        "x": 372.8492126464844,
+        "y": 430.10064697265625,
+        "radius": 31.0
+      },
+      {
+        "x": 265.8773193359375,
+        "y": 388.6058044433594,
+        "radius": 29.0
+      },
+      {
+        "x": 219.85630798339844,
+        "y": 283.328369140625,
+        "radius": 30.0
+      },
+      {
+        "x": 263.3998718261719,
+        "y": 177.02369689941406,
+        "radius": 32.0
+      },
+      {
+        "x": 369.8859558105469,
+        "y": 133.5913543701172,
+        "radius": 29.0
+      },
+      {
+        "x": 475.3155212402344,
+        "y": 177.35533142089844,
+        "radius": 28.0
+      }
+    ],
+    "note": "Eight coins in a ring under a narrow spotlight on wood, slight camera angle."
+  },
+  "test_15_mixed_ten.png": {
+    "count": 10,
+    "coins": [
+      {
+        "x": 170.0,
+        "y": 170.0,
+        "radius": 34.0
+      },
+      {
+        "x": 300.0,
+        "y": 160.0,
+        "radius": 24.0
+      },
+      {
+        "x": 430.0,
+        "y": 175.0,
+        "radius": 29.0
+      },
+      {
+        "x": 560.0,
+        "y": 165.0,
+        "radius": 34.0
+      },
+      {
+        "x": 220.0,
+        "y": 300.0,
+        "radius": 28.0
+      },
+      {
+        "x": 350.0,
+        "y": 310.0,
+        "radius": 40.0
+      },
+      {
+        "x": 470.0,
+        "y": 295.0,
+        "radius": 26.0
+      },
+      {
+        "x": 590.0,
+        "y": 320.0,
+        "radius": 30.0
+      },
+      {
+        "x": 280.0,
+        "y": 430.0,
+        "radius": 40.0
+      },
+      {
+        "x": 338.0,
+        "y": 448.0,
+        "radius": 34.0
+      }
+    ],
+    "note": "Ten mixed-size coins, one overlapping pair, on fabric under harsh side light."
+  }
+}

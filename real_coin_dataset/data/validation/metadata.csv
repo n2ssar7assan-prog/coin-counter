@@ -1,0 +1,115 @@
+file_name,coin_id,image_id,side,country,currency,denomination,year,coin_type,material,shape,camera,lookalike_group
+IMG_0036.jpg,COIN_0006,IMG_0036,obverse,Bangladesh,taka,5,2006,BANGLADESH_5_TAKA,steel,round,action-cam,COIN_0006
+IMG_0037.jpg,COIN_0006,IMG_0037,obverse,Bangladesh,taka,5,2006,BANGLADESH_5_TAKA,steel,round,action-cam,COIN_0006
+IMG_0038.jpg,COIN_0006,IMG_0038,obverse,Bangladesh,taka,5,2006,BANGLADESH_5_TAKA,steel,round,nubia,COIN_0006
+IMG_0039.jpg,COIN_0006,IMG_0039,obverse,Bangladesh,taka,5,2006,BANGLADESH_5_TAKA,steel,round,samsung-note,COIN_0006
+IMG_0040.jpg,COIN_0006,IMG_0040,reverse,Bangladesh,taka,5,2006,BANGLADESH_5_TAKA,steel,round,action-cam,COIN_0006
+IMG_0041.jpg,COIN_0006,IMG_0041,reverse,Bangladesh,taka,5,2006,BANGLADESH_5_TAKA,steel,round,action-cam,COIN_0006
+IMG_0042.jpg,COIN_0006,IMG_0042,reverse,Bangladesh,taka,5,2006,BANGLADESH_5_TAKA,steel,round,nubia,COIN_0006
+IMG_0043.jpg,COIN_0006,IMG_0043,reverse,Bangladesh,taka,5,2006,BANGLADESH_5_TAKA,steel,round,samsung-note,COIN_0006
+IMG_0076.jpg,COIN_0011,IMG_0076,obverse,Pakistan,paisa,10,1969,PAKISTAN_10_PAISA,nickel-brass,scalloped,action-cam,COIN_0011
+IMG_0078.jpg,COIN_0011,IMG_0078,obverse,Pakistan,paisa,10,1969,PAKISTAN_10_PAISA,nickel-brass,scalloped,nubia,COIN_0011
+IMG_0079.jpg,COIN_0011,IMG_0079,reverse,Pakistan,paisa,10,1969,PAKISTAN_10_PAISA,nickel-brass,scalloped,action-cam,COIN_0011
+IMG_0080.jpg,COIN_0011,IMG_0080,reverse,Pakistan,paisa,10,1969,PAKISTAN_10_PAISA,nickel-brass,scalloped,action-cam,COIN_0011
+IMG_0081.jpg,COIN_0011,IMG_0081,reverse,Pakistan,paisa,10,1969,PAKISTAN_10_PAISA,nickel-brass,scalloped,nubia,COIN_0011
+IMG_0082.jpg,COIN_0011,IMG_0082,obverse,Pakistan,paisa,10,1969,PAKISTAN_10_PAISA,nickel-brass,scalloped,action-cam,COIN_0011
+IMG_0083.jpg,COIN_0011,IMG_0083,obverse,Pakistan,paisa,10,1969,PAKISTAN_10_PAISA,nickel-brass,scalloped,action-cam,COIN_0011
+IMG_0084.jpg,COIN_0011,IMG_0084,obverse,Pakistan,paisa,10,1969,PAKISTAN_10_PAISA,nickel-brass,scalloped,nubia,COIN_0011
+IMG_0142.jpg,COIN_0020,IMG_0142,obverse,United Arab Emirates,dirham,1,,UNITED_ARAB_EMIRATES_1_DIRHAM,cupronickel,round,action-cam,COIN_0020
+IMG_0143.jpg,COIN_0020,IMG_0143,obverse,United Arab Emirates,dirham,1,,UNITED_ARAB_EMIRATES_1_DIRHAM,cupronickel,round,action-cam,COIN_0020
+IMG_0144.jpg,COIN_0020,IMG_0144,obverse,United Arab Emirates,dirham,1,,UNITED_ARAB_EMIRATES_1_DIRHAM,cupronickel,round,nubia,COIN_0020
+IMG_0145.jpg,COIN_0020,IMG_0145,obverse,United Arab Emirates,dirham,1,,UNITED_ARAB_EMIRATES_1_DIRHAM,cupronickel,round,samsung-note,COIN_0020
+IMG_0146.jpg,COIN_0021,IMG_0146,obverse,United Arab Emirates,dirham,1,,UNITED_ARAB_EMIRATES_1_DIRHAM,cupronickel,round,action-cam,COIN_0021
+IMG_0147.jpg,COIN_0021,IMG_0147,obverse,United Arab Emirates,dirham,1,,UNITED_ARAB_EMIRATES_1_DIRHAM,cupronickel,round,action-cam,COIN_0021
+IMG_0148.jpg,COIN_0021,IMG_0148,obverse,United Arab Emirates,dirham,1,,UNITED_ARAB_EMIRATES_1_DIRHAM,cupronickel,round,nubia,COIN_0021
+IMG_0149.jpg,COIN_0021,IMG_0149,obverse,United Arab Emirates,dirham,1,,UNITED_ARAB_EMIRATES_1_DIRHAM,cupronickel,round,samsung-note,COIN_0021
+IMG_0234.jpg,COIN_0034,IMG_0234,obverse,Italy,euro cent,20,2002,ITALY_20_EURO_CENT,nordic gold,spanish flower,action-cam,COIN_0034
+IMG_0235.jpg,COIN_0034,IMG_0235,obverse,Italy,euro cent,20,2002,ITALY_20_EURO_CENT,nordic gold,spanish flower,action-cam,COIN_0034
+IMG_0236.jpg,COIN_0034,IMG_0236,obverse,Italy,euro cent,20,2002,ITALY_20_EURO_CENT,nordic gold,spanish flower,nubia,COIN_0034
+IMG_0237.jpg,COIN_0034,IMG_0237,reverse,Italy,euro cent,20,2002,ITALY_20_EURO_CENT,nordic gold,spanish flower,action-cam,COIN_0034
+IMG_0239.jpg,COIN_0034,IMG_0239,reverse,Italy,euro cent,20,2002,ITALY_20_EURO_CENT,nordic gold,spanish flower,nubia,COIN_0034
+IMG_0308.jpg,COIN_0044,IMG_0308,obverse,India,rupee,1,2002,INDIA_1_RUPEE,steel,round,action-cam,COIN_0044
+IMG_0310.jpg,COIN_0044,IMG_0310,obverse,India,rupee,1,2002,INDIA_1_RUPEE,steel,round,nubia,COIN_0044
+IMG_0311.jpg,COIN_0044,IMG_0311,reverse,India,rupee,1,2002,INDIA_1_RUPEE,steel,round,action-cam,COIN_0044
+IMG_0312.jpg,COIN_0044,IMG_0312,reverse,India,rupee,1,2002,INDIA_1_RUPEE,steel,round,action-cam,COIN_0044
+IMG_0313.jpg,COIN_0044,IMG_0313,reverse,India,rupee,1,2002,INDIA_1_RUPEE,steel,round,nubia,COIN_0044
+IMG_0401.jpg,COIN_0059,IMG_0401,obverse,Hong Kong,dollar,1,1996,HONG_KONG_1_DOLLAR,cupronickel,round,nubia,COIN_0059
+IMG_0402.jpg,COIN_0059,IMG_0402,obverse,Hong Kong,dollar,1,1996,HONG_KONG_1_DOLLAR,cupronickel,round,samsung-note,COIN_0059
+IMG_0403.jpg,COIN_0059,IMG_0403,reverse,Hong Kong,dollar,1,1996,HONG_KONG_1_DOLLAR,cupronickel,round,nubia,COIN_0059
+IMG_0404.jpg,COIN_0059,IMG_0404,reverse,Hong Kong,dollar,1,1996,HONG_KONG_1_DOLLAR,cupronickel,round,samsung-note,COIN_0059
+IMG_0425.jpg,COIN_0065,IMG_0425,obverse,Singapore,cent,20,1990,SINGAPORE_20_CENT,cupronickel,round,nubia,COIN_0065
+IMG_0426.jpg,COIN_0065,IMG_0426,obverse,Singapore,cent,20,1990,SINGAPORE_20_CENT,cupronickel,round,samsung-note,COIN_0065
+IMG_0427.jpg,COIN_0065,IMG_0427,reverse,Singapore,cent,20,1990,SINGAPORE_20_CENT,cupronickel,round,nubia,COIN_0065
+IMG_0428.jpg,COIN_0065,IMG_0428,reverse,Singapore,cent,20,1990,SINGAPORE_20_CENT,cupronickel,round,samsung-note,COIN_0065
+IMG_0488.jpg,COIN_0081,IMG_0488,obverse,Japan,yen,1,,JAPAN_1_YEN,aluminium,round,action-cam,JP1
+IMG_0489.jpg,COIN_0081,IMG_0489,obverse,Japan,yen,1,,JAPAN_1_YEN,aluminium,round,action-cam,JP1
+IMG_0490.jpg,COIN_0081,IMG_0490,reverse,Japan,yen,1,,JAPAN_1_YEN,aluminium,round,action-cam,JP1
+IMG_0491.jpg,COIN_0081,IMG_0491,reverse,Japan,yen,1,,JAPAN_1_YEN,aluminium,round,action-cam,JP1
+IMG_0496.jpg,COIN_0083,IMG_0496,obverse,Japan,yen,1,,JAPAN_1_YEN,aluminium,round,action-cam,JP1
+IMG_0497.jpg,COIN_0083,IMG_0497,obverse,Japan,yen,1,,JAPAN_1_YEN,aluminium,round,action-cam,JP1
+IMG_0498.jpg,COIN_0083,IMG_0498,reverse,Japan,yen,1,,JAPAN_1_YEN,aluminium,round,action-cam,JP1
+IMG_0499.jpg,COIN_0083,IMG_0499,reverse,Japan,yen,1,,JAPAN_1_YEN,aluminium,round,action-cam,JP1
+IMG_0512.jpg,COIN_0213,IMG_0512,obverse,Saudi Arabia,halala,25,2002,SAUDI_ARABIA_25_HALALA,cupronickel,round,action-cam,SAUDI_25_50_1400
+IMG_0513.jpg,COIN_0213,IMG_0513,obverse,Saudi Arabia,halala,25,2002,SAUDI_ARABIA_25_HALALA,cupronickel,round,action-cam,SAUDI_25_50_1400
+IMG_0514.jpg,COIN_0213,IMG_0514,reverse,Saudi Arabia,halala,25,2002,SAUDI_ARABIA_25_HALALA,cupronickel,round,action-cam,SAUDI_25_50_1400
+IMG_0515.jpg,COIN_0213,IMG_0515,reverse,Saudi Arabia,halala,25,2002,SAUDI_ARABIA_25_HALALA,cupronickel,round,action-cam,SAUDI_25_50_1400
+IMG_0524.jpg,COIN_0090,IMG_0524,obverse,Saudi Arabia,halala,50,2010,SAUDI_ARABIA_50_HALALA,cupronickel,round,action-cam,SAUDI_25_50_1400
+IMG_0525.jpg,COIN_0090,IMG_0525,obverse,Saudi Arabia,halala,50,2010,SAUDI_ARABIA_50_HALALA,cupronickel,round,action-cam,SAUDI_25_50_1400
+IMG_0526.jpg,COIN_0090,IMG_0526,reverse,Saudi Arabia,halala,50,2010,SAUDI_ARABIA_50_HALALA,cupronickel,round,action-cam,SAUDI_25_50_1400
+IMG_0527.jpg,COIN_0090,IMG_0527,reverse,Saudi Arabia,halala,50,2010,SAUDI_ARABIA_50_HALALA,cupronickel,round,action-cam,SAUDI_25_50_1400
+IMG_0556.jpg,COIN_0098,IMG_0556,obverse,Saudi Arabia,halala,25,,SAUDI_ARABIA_25_HALALA,cupronickel,round,action-cam,SAUDI_25_50_1400
+IMG_0557.jpg,COIN_0098,IMG_0557,obverse,Saudi Arabia,halala,25,,SAUDI_ARABIA_25_HALALA,cupronickel,round,action-cam,SAUDI_25_50_1400
+IMG_0558.jpg,COIN_0098,IMG_0558,reverse,Saudi Arabia,halala,25,,SAUDI_ARABIA_25_HALALA,cupronickel,round,action-cam,SAUDI_25_50_1400
+IMG_0559.jpg,COIN_0098,IMG_0559,reverse,Saudi Arabia,halala,25,,SAUDI_ARABIA_25_HALALA,cupronickel,round,action-cam,SAUDI_25_50_1400
+IMG_0572.jpg,COIN_0102,IMG_0572,obverse,Saudi Arabia,halala,25,,SAUDI_ARABIA_25_HALALA,cupronickel,round,action-cam,SAUDI_25_50_1400
+IMG_0573.jpg,COIN_0102,IMG_0573,obverse,Saudi Arabia,halala,25,,SAUDI_ARABIA_25_HALALA,cupronickel,round,action-cam,SAUDI_25_50_1400
+IMG_0574.jpg,COIN_0102,IMG_0574,reverse,Saudi Arabia,halala,25,,SAUDI_ARABIA_25_HALALA,cupronickel,round,action-cam,SAUDI_25_50_1400
+IMG_0575.jpg,COIN_0102,IMG_0575,reverse,Saudi Arabia,halala,25,,SAUDI_ARABIA_25_HALALA,cupronickel,round,action-cam,SAUDI_25_50_1400
+IMG_0697.jpg,COIN_0134,IMG_0697,obverse,Bangladesh,poisha,10,,BANGLADESH_10_POISHA,aluminium,scalloped,samsung-note,BD_ALU_SCALLOP
+IMG_0698.jpg,COIN_0134,IMG_0698,reverse,Bangladesh,poisha,10,,BANGLADESH_10_POISHA,aluminium,scalloped,samsung-note,BD_ALU_SCALLOP
+IMG_0699.jpg,COIN_0135,IMG_0699,obverse,Bangladesh,poisha,10,,BANGLADESH_10_POISHA,aluminium,scalloped,samsung-note,BD_ALU_SCALLOP
+IMG_0700.jpg,COIN_0135,IMG_0700,reverse,Bangladesh,poisha,10,,BANGLADESH_10_POISHA,aluminium,scalloped,samsung-note,BD_ALU_SCALLOP
+IMG_0767.jpg,COIN_0169,IMG_0767,obverse,Japan,yen,1,,JAPAN_1_YEN,aluminium,round,nubia,JP1
+IMG_0768.jpg,COIN_0169,IMG_0768,reverse,Japan,yen,1,,JAPAN_1_YEN,aluminium,round,nubia,JP1
+IMG_0769.jpg,COIN_0170,IMG_0769,obverse,Japan,yen,1,1992,JAPAN_1_YEN,aluminium,round,nubia,JP1
+IMG_0770.jpg,COIN_0170,IMG_0770,reverse,Japan,yen,1,1992,JAPAN_1_YEN,aluminium,round,nubia,JP1
+IMG_0771.jpg,COIN_0171,IMG_0771,obverse,Japan,yen,1,,JAPAN_1_YEN,aluminium,round,samsung-note,JP1
+IMG_0772.jpg,COIN_0171,IMG_0772,reverse,Japan,yen,1,,JAPAN_1_YEN,aluminium,round,samsung-note,JP1
+IMG_0773.jpg,COIN_0172,IMG_0773,obverse,Japan,yen,1,,JAPAN_1_YEN,aluminium,round,samsung-note,JP1
+IMG_0774.jpg,COIN_0172,IMG_0774,reverse,Japan,yen,1,,JAPAN_1_YEN,aluminium,round,samsung-note,JP1
+IMG_0799.jpg,COIN_0185,IMG_0799,obverse,Malaysia,sen,20,1988,MALAYSIA_20_SEN,cupronickel,round,samsung-note,MY10
+IMG_0800.jpg,COIN_0185,IMG_0800,reverse,Malaysia,sen,20,1988,MALAYSIA_20_SEN,cupronickel,round,samsung-note,MY10
+IMG_0844.jpg,COIN_0208,IMG_0844,obverse,Saudi Arabia,halala,25,,SAUDI_ARABIA_25_HALALA,cupronickel,round,nubia,SAUDI_25_50_1400
+IMG_0845.jpg,COIN_0208,IMG_0845,reverse,Saudi Arabia,halala,25,,SAUDI_ARABIA_25_HALALA,cupronickel,round,nubia,SAUDI_25_50_1400
+IMG_0846.jpg,COIN_0209,IMG_0846,obverse,Saudi Arabia,halala,25,,SAUDI_ARABIA_25_HALALA,cupronickel,round,nubia,SAUDI_25_50_1400
+IMG_0847.jpg,COIN_0209,IMG_0847,reverse,Saudi Arabia,halala,25,,SAUDI_ARABIA_25_HALALA,cupronickel,round,nubia,SAUDI_25_50_1400
+IMG_0848.jpg,COIN_0210,IMG_0848,obverse,Saudi Arabia,halala,25,1980,SAUDI_ARABIA_25_HALALA,cupronickel,round,nubia,SAUDI_25_50_1400
+IMG_0849.jpg,COIN_0210,IMG_0849,reverse,Saudi Arabia,halala,25,1980,SAUDI_ARABIA_25_HALALA,cupronickel,round,nubia,SAUDI_25_50_1400
+IMG_0850.jpg,COIN_0211,IMG_0850,obverse,Saudi Arabia,halala,25,2009,SAUDI_ARABIA_25_HALALA,cupronickel,round,nubia,SAUDI_25_50_1400
+IMG_0851.jpg,COIN_0211,IMG_0851,reverse,Saudi Arabia,halala,25,2009,SAUDI_ARABIA_25_HALALA,cupronickel,round,nubia,SAUDI_25_50_1400
+IMG_0852.jpg,COIN_0212,IMG_0852,obverse,Saudi Arabia,halala,50,,SAUDI_ARABIA_50_HALALA,cupronickel,round,nubia,SAUDI_25_50_1400
+IMG_0853.jpg,COIN_0212,IMG_0853,reverse,Saudi Arabia,halala,50,,SAUDI_ARABIA_50_HALALA,cupronickel,round,nubia,SAUDI_25_50_1400
+IMG_0854.jpg,COIN_0213,IMG_0854,obverse,Saudi Arabia,halala,25,2002,SAUDI_ARABIA_25_HALALA,cupronickel,round,samsung-note,SAUDI_25_50_1400
+IMG_0855.jpg,COIN_0213,IMG_0855,reverse,Saudi Arabia,halala,25,2002,SAUDI_ARABIA_25_HALALA,cupronickel,round,samsung-note,SAUDI_25_50_1400
+IMG_0856.jpg,COIN_0214,IMG_0856,obverse,Saudi Arabia,halala,50,1980,SAUDI_ARABIA_50_HALALA,cupronickel,round,samsung-note,SAUDI_25_50_1400
+IMG_0857.jpg,COIN_0214,IMG_0857,reverse,Saudi Arabia,halala,50,1980,SAUDI_ARABIA_50_HALALA,cupronickel,round,samsung-note,SAUDI_25_50_1400
+IMG_0858.jpg,COIN_0215,IMG_0858,obverse,Saudi Arabia,halala,50,,SAUDI_ARABIA_50_HALALA,cupronickel,round,samsung-note,SAUDI_25_50_1400
+IMG_0859.jpg,COIN_0215,IMG_0859,reverse,Saudi Arabia,halala,50,,SAUDI_ARABIA_50_HALALA,cupronickel,round,samsung-note,SAUDI_25_50_1400
+IMG_0860.jpg,COIN_0216,IMG_0860,obverse,Saudi Arabia,halala,50,,SAUDI_ARABIA_50_HALALA,cupronickel,round,samsung-note,SAUDI_25_50_1400
+IMG_0861.jpg,COIN_0216,IMG_0861,reverse,Saudi Arabia,halala,50,,SAUDI_ARABIA_50_HALALA,cupronickel,round,samsung-note,SAUDI_25_50_1400
+IMG_0862.jpg,COIN_0217,IMG_0862,obverse,Saudi Arabia,halala,50,,SAUDI_ARABIA_50_HALALA,cupronickel,round,samsung-note,SAUDI_25_50_1400
+IMG_0863.jpg,COIN_0217,IMG_0863,reverse,Saudi Arabia,halala,50,,SAUDI_ARABIA_50_HALALA,cupronickel,round,samsung-note,SAUDI_25_50_1400
+IMG_0864.jpg,COIN_0218,IMG_0864,obverse,Saudi Arabia,halala,50,2015,SAUDI_ARABIA_50_HALALA,cupronickel,round,samsung-note,SAUDI_25_50_1400
+IMG_0865.jpg,COIN_0218,IMG_0865,reverse,Saudi Arabia,halala,50,2015,SAUDI_ARABIA_50_HALALA,cupronickel,round,samsung-note,SAUDI_25_50_1400
+IMG_0866.jpg,COIN_0219,IMG_0866,obverse,Saudi Arabia,halala,50,2010,SAUDI_ARABIA_50_HALALA,cupronickel,round,samsung-note,SAUDI_25_50_1400
+IMG_0867.jpg,COIN_0219,IMG_0867,reverse,Saudi Arabia,halala,50,2010,SAUDI_ARABIA_50_HALALA,cupronickel,round,samsung-note,SAUDI_25_50_1400
+IMG_0922.jpg,COIN_0247,IMG_0922,obverse,Pakistan,paisa,50,1969,PAKISTAN_50_PAISA,nickel,round,nubia,UNKNOWN_PHONE
+IMG_0923.jpg,COIN_0247,IMG_0923,reverse,Pakistan,paisa,50,1969,PAKISTAN_50_PAISA,nickel,round,nubia,UNKNOWN_PHONE
+IMG_0924.jpg,COIN_0248,IMG_0924,obverse,Singapore,cent,10,,SINGAPORE_10_CENT,cupronickel,round,nubia,UNKNOWN_PHONE
+IMG_0925.jpg,COIN_0248,IMG_0925,reverse,Singapore,cent,10,,SINGAPORE_10_CENT,cupronickel,round,nubia,UNKNOWN_PHONE
+IMG_0926.jpg,COIN_0249,IMG_0926,obverse,Saudi Arabia,halala,50,,SAUDI_ARABIA_50_HALALA,cupronickel,round,samsung-note,UNKNOWN_PHONE
+IMG_0927.jpg,COIN_0249,IMG_0927,reverse,Saudi Arabia,halala,50,,SAUDI_ARABIA_50_HALALA,cupronickel,round,samsung-note,UNKNOWN_PHONE
+IMG_0928.jpg,COIN_0250,IMG_0928,obverse,Singapore,cent,5,1988,SINGAPORE_5_CENT,cupronickel,round,samsung-note,UNKNOWN_PHONE
+IMG_0929.jpg,COIN_0250,IMG_0929,reverse,Singapore,cent,5,1988,SINGAPORE_5_CENT,cupronickel,round,samsung-note,UNKNOWN_PHONE
+IMG_0930.jpg,COIN_0251,IMG_0930,obverse,Pakistan,paisa,50,1963,PAKISTAN_50_PAISA,nickel,round,samsung-note,UNKNOWN_PHONE
+IMG_0931.jpg,COIN_0251,IMG_0931,reverse,Pakistan,paisa,50,1963,PAKISTAN_50_PAISA,nickel,round,samsung-note,UNKNOWN_PHONE

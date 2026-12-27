@@ -1,0 +1,137 @@
+file_name,coin_id,image_id,side,country,currency,denomination,year,coin_type,material,shape,camera,lookalike_group
+IMG_0001.jpg,COIN_0001,IMG_0001,obverse,South Korea,won,500,2008,SOUTH_KOREA_500_WON,cupronickel,round,action-cam,COIN_0001
+IMG_0002.jpg,COIN_0001,IMG_0002,obverse,South Korea,won,500,2008,SOUTH_KOREA_500_WON,cupronickel,round,action-cam,COIN_0001
+IMG_0003.jpg,COIN_0001,IMG_0003,obverse,South Korea,won,500,2008,SOUTH_KOREA_500_WON,cupronickel,round,nubia,COIN_0001
+IMG_0004.jpg,COIN_0001,IMG_0004,obverse,South Korea,won,500,2008,SOUTH_KOREA_500_WON,cupronickel,round,samsung-note,COIN_0001
+IMG_0005.jpg,COIN_0001,IMG_0005,reverse,South Korea,won,500,2008,SOUTH_KOREA_500_WON,cupronickel,round,action-cam,COIN_0001
+IMG_0006.jpg,COIN_0001,IMG_0006,reverse,South Korea,won,500,2008,SOUTH_KOREA_500_WON,cupronickel,round,action-cam,COIN_0001
+IMG_0007.jpg,COIN_0001,IMG_0007,reverse,South Korea,won,500,2008,SOUTH_KOREA_500_WON,cupronickel,round,nubia,COIN_0001
+IMG_0008.jpg,COIN_0001,IMG_0008,reverse,South Korea,won,500,2008,SOUTH_KOREA_500_WON,cupronickel,round,samsung-note,COIN_0001
+IMG_0102.jpg,COIN_0015,IMG_0102,obverse,Malaysia,sen,50,1981,MALAYSIA_50_SEN,cupronickel,round,action-cam,COIN_0015
+IMG_0103.jpg,COIN_0015,IMG_0103,obverse,Malaysia,sen,50,1981,MALAYSIA_50_SEN,cupronickel,round,action-cam,COIN_0015
+IMG_0104.jpg,COIN_0015,IMG_0104,obverse,Malaysia,sen,50,1981,MALAYSIA_50_SEN,cupronickel,round,nubia,COIN_0015
+IMG_0105.jpg,COIN_0015,IMG_0105,obverse,Malaysia,sen,50,1981,MALAYSIA_50_SEN,cupronickel,round,samsung-note,COIN_0015
+IMG_0106.jpg,COIN_0015,IMG_0106,reverse,Malaysia,sen,50,1981,MALAYSIA_50_SEN,cupronickel,round,action-cam,COIN_0015
+IMG_0107.jpg,COIN_0015,IMG_0107,reverse,Malaysia,sen,50,1981,MALAYSIA_50_SEN,cupronickel,round,action-cam,COIN_0015
+IMG_0108.jpg,COIN_0015,IMG_0108,reverse,Malaysia,sen,50,1981,MALAYSIA_50_SEN,cupronickel,round,nubia,COIN_0015
+IMG_0109.jpg,COIN_0015,IMG_0109,reverse,Malaysia,sen,50,1981,MALAYSIA_50_SEN,cupronickel,round,samsung-note,COIN_0015
+IMG_0118.jpg,COIN_0017,IMG_0118,obverse,India,rupee,2,2007,INDIA_2_RUPEE,steel,round,action-cam,COIN_0017
+IMG_0119.jpg,COIN_0017,IMG_0119,obverse,India,rupee,2,2007,INDIA_2_RUPEE,steel,round,action-cam,COIN_0017
+IMG_0120.jpg,COIN_0017,IMG_0120,obverse,India,rupee,2,2007,INDIA_2_RUPEE,steel,round,nubia,COIN_0017
+IMG_0121.jpg,COIN_0017,IMG_0121,obverse,India,rupee,2,2007,INDIA_2_RUPEE,steel,round,samsung-note,COIN_0017
+IMG_0122.jpg,COIN_0017,IMG_0122,reverse,India,rupee,2,2007,INDIA_2_RUPEE,steel,round,action-cam,COIN_0017
+IMG_0123.jpg,COIN_0017,IMG_0123,reverse,India,rupee,2,2007,INDIA_2_RUPEE,steel,round,action-cam,COIN_0017
+IMG_0124.jpg,COIN_0017,IMG_0124,reverse,India,rupee,2,2007,INDIA_2_RUPEE,steel,round,nubia,COIN_0017
+IMG_0125.jpg,COIN_0017,IMG_0125,reverse,India,rupee,2,2007,INDIA_2_RUPEE,steel,round,samsung-note,COIN_0017
+IMG_0126.jpg,COIN_0018,IMG_0126,obverse,Malaysia,sen,50,2010,MALAYSIA_50_SEN,cupronickel,round,action-cam,COIN_0018
+IMG_0127.jpg,COIN_0018,IMG_0127,obverse,Malaysia,sen,50,2010,MALAYSIA_50_SEN,cupronickel,round,action-cam,COIN_0018
+IMG_0128.jpg,COIN_0018,IMG_0128,obverse,Malaysia,sen,50,2010,MALAYSIA_50_SEN,cupronickel,round,nubia,COIN_0018
+IMG_0129.jpg,COIN_0018,IMG_0129,obverse,Malaysia,sen,50,2010,MALAYSIA_50_SEN,cupronickel,round,samsung-note,COIN_0018
+IMG_0130.jpg,COIN_0018,IMG_0130,reverse,Malaysia,sen,50,2010,MALAYSIA_50_SEN,cupronickel,round,action-cam,COIN_0018
+IMG_0131.jpg,COIN_0018,IMG_0131,reverse,Malaysia,sen,50,2010,MALAYSIA_50_SEN,cupronickel,round,action-cam,COIN_0018
+IMG_0132.jpg,COIN_0018,IMG_0132,reverse,Malaysia,sen,50,2010,MALAYSIA_50_SEN,cupronickel,round,nubia,COIN_0018
+IMG_0133.jpg,COIN_0018,IMG_0133,reverse,Malaysia,sen,50,2010,MALAYSIA_50_SEN,cupronickel,round,samsung-note,COIN_0018
+IMG_0166.jpg,COIN_0024,IMG_0166,obverse,Saudi Arabia,halala,50,2015,SAUDI_ARABIA_50_HALALA,cupronickel,round,action-cam,COIN_0024
+IMG_0167.jpg,COIN_0024,IMG_0167,obverse,Saudi Arabia,halala,50,2015,SAUDI_ARABIA_50_HALALA,cupronickel,round,action-cam,COIN_0024
+IMG_0168.jpg,COIN_0024,IMG_0168,obverse,Saudi Arabia,halala,50,2015,SAUDI_ARABIA_50_HALALA,cupronickel,round,nubia,COIN_0024
+IMG_0169.jpg,COIN_0024,IMG_0169,reverse,Saudi Arabia,halala,50,2015,SAUDI_ARABIA_50_HALALA,cupronickel,round,action-cam,COIN_0024
+IMG_0170.jpg,COIN_0024,IMG_0170,reverse,Saudi Arabia,halala,50,2015,SAUDI_ARABIA_50_HALALA,cupronickel,round,action-cam,COIN_0024
+IMG_0171.jpg,COIN_0024,IMG_0171,reverse,Saudi Arabia,halala,50,2015,SAUDI_ARABIA_50_HALALA,cupronickel,round,nubia,COIN_0024
+IMG_0178.jpg,COIN_0026,IMG_0178,obverse,United States,cent,25,1989,UNITED_STATES_25_CENT,cupronickel,round,action-cam,COIN_0026
+IMG_0179.jpg,COIN_0026,IMG_0179,obverse,United States,cent,25,1989,UNITED_STATES_25_CENT,cupronickel,round,action-cam,COIN_0026
+IMG_0180.jpg,COIN_0026,IMG_0180,obverse,United States,cent,25,1989,UNITED_STATES_25_CENT,cupronickel,round,nubia,COIN_0026
+IMG_0181.jpg,COIN_0026,IMG_0181,reverse,United States,cent,25,1989,UNITED_STATES_25_CENT,cupronickel,round,action-cam,COIN_0026
+IMG_0182.jpg,COIN_0026,IMG_0182,reverse,United States,cent,25,1989,UNITED_STATES_25_CENT,cupronickel,round,action-cam,COIN_0026
+IMG_0183.jpg,COIN_0026,IMG_0183,reverse,United States,cent,25,1989,UNITED_STATES_25_CENT,cupronickel,round,nubia,COIN_0026
+IMG_0256.jpg,COIN_0037,IMG_0256,obverse,India,rupee,2,2011,INDIA_2_RUPEE,steel,round,action-cam,COIN_0037
+IMG_0258.jpg,COIN_0037,IMG_0258,obverse,India,rupee,2,2011,INDIA_2_RUPEE,steel,round,nubia,COIN_0037
+IMG_0259.jpg,COIN_0037,IMG_0259,obverse,India,rupee,2,2011,INDIA_2_RUPEE,steel,round,samsung-note,COIN_0037
+IMG_0260.jpg,COIN_0037,IMG_0260,reverse,India,rupee,2,2011,INDIA_2_RUPEE,steel,round,action-cam,COIN_0037
+IMG_0262.jpg,COIN_0037,IMG_0262,reverse,India,rupee,2,2011,INDIA_2_RUPEE,steel,round,nubia,COIN_0037
+IMG_0263.jpg,COIN_0037,IMG_0263,reverse,India,rupee,2,2011,INDIA_2_RUPEE,steel,round,samsung-note,COIN_0037
+IMG_0314.jpg,COIN_0045,IMG_0314,obverse,India,rupee,1,2002,INDIA_1_RUPEE,steel,round,action-cam,COIN_0045
+IMG_0315.jpg,COIN_0045,IMG_0315,obverse,India,rupee,1,2002,INDIA_1_RUPEE,steel,round,action-cam,COIN_0045
+IMG_0316.jpg,COIN_0045,IMG_0316,obverse,India,rupee,1,2002,INDIA_1_RUPEE,steel,round,nubia,COIN_0045
+IMG_0317.jpg,COIN_0045,IMG_0317,reverse,India,rupee,1,2002,INDIA_1_RUPEE,steel,round,action-cam,COIN_0045
+IMG_0319.jpg,COIN_0045,IMG_0319,reverse,India,rupee,1,2002,INDIA_1_RUPEE,steel,round,nubia,COIN_0045
+IMG_0393.jpg,COIN_0057,IMG_0393,obverse,Philippines,sentimo,25,,PHILIPPINES_25_SENTIMO,brass,round,nubia,COIN_0057
+IMG_0394.jpg,COIN_0057,IMG_0394,obverse,Philippines,sentimo,25,,PHILIPPINES_25_SENTIMO,brass,round,samsung-note,COIN_0057
+IMG_0395.jpg,COIN_0057,IMG_0395,reverse,Philippines,sentimo,25,,PHILIPPINES_25_SENTIMO,brass,round,nubia,COIN_0057
+IMG_0396.jpg,COIN_0057,IMG_0396,reverse,Philippines,sentimo,25,,PHILIPPINES_25_SENTIMO,brass,round,samsung-note,COIN_0057
+IMG_0454.jpg,COIN_0072,IMG_0454,obverse,Italy,euro cent,20,2002,ITALY_20_EURO_CENT,nordic gold,spanish flower,action-cam,EURO20
+IMG_0455.jpg,COIN_0072,IMG_0455,obverse,Italy,euro cent,20,2002,ITALY_20_EURO_CENT,nordic gold,spanish flower,action-cam,EURO20
+IMG_0456.jpg,COIN_0072,IMG_0456,reverse,Italy,euro cent,20,2002,ITALY_20_EURO_CENT,nordic gold,spanish flower,action-cam,EURO20
+IMG_0457.jpg,COIN_0072,IMG_0457,reverse,Italy,euro cent,20,2002,ITALY_20_EURO_CENT,nordic gold,spanish flower,action-cam,EURO20
+IMG_0478.jpg,COIN_0078,IMG_0478,obverse,Malaysia,sen,20,2009,MALAYSIA_20_SEN,cupronickel,round,action-cam,MY20
+IMG_0479.jpg,COIN_0078,IMG_0479,obverse,Malaysia,sen,20,2009,MALAYSIA_20_SEN,cupronickel,round,action-cam,MY20
+IMG_0480.jpg,COIN_0078,IMG_0480,reverse,Malaysia,sen,20,2009,MALAYSIA_20_SEN,cupronickel,round,action-cam,MY20
+IMG_0481.jpg,COIN_0078,IMG_0481,reverse,Malaysia,sen,20,2009,MALAYSIA_20_SEN,cupronickel,round,action-cam,MY20
+IMG_0504.jpg,COIN_0085,IMG_0504,obverse,Switzerland,rappen,10,,SWITZERLAND_10_RAPPEN,cupronickel,round,action-cam,SWISS10
+IMG_0505.jpg,COIN_0085,IMG_0505,obverse,Switzerland,rappen,10,,SWITZERLAND_10_RAPPEN,cupronickel,round,action-cam,SWISS10
+IMG_0506.jpg,COIN_0085,IMG_0506,reverse,Switzerland,rappen,10,,SWITZERLAND_10_RAPPEN,cupronickel,round,action-cam,SWISS10
+IMG_0507.jpg,COIN_0085,IMG_0507,reverse,Switzerland,rappen,10,,SWITZERLAND_10_RAPPEN,cupronickel,round,action-cam,SWISS10
+IMG_0548.jpg,COIN_0096,IMG_0548,obverse,Malaysia,sen,20,,MALAYSIA_20_SEN,cupronickel,round,action-cam,MY20
+IMG_0550.jpg,COIN_0096,IMG_0550,reverse,Malaysia,sen,20,,MALAYSIA_20_SEN,cupronickel,round,action-cam,MY20
+IMG_0551.jpg,COIN_0096,IMG_0551,reverse,Malaysia,sen,20,,MALAYSIA_20_SEN,cupronickel,round,action-cam,MY20
+IMG_0614.jpg,COIN_0113,IMG_0614,obverse,Malaysia,sen,20,,MALAYSIA_20_SEN,cupronickel,round,action-cam,MY20
+IMG_0615.jpg,COIN_0113,IMG_0615,obverse,Malaysia,sen,20,,MALAYSIA_20_SEN,cupronickel,round,action-cam,MY20
+IMG_0616.jpg,COIN_0113,IMG_0616,reverse,Malaysia,sen,20,,MALAYSIA_20_SEN,cupronickel,round,action-cam,MY20
+IMG_0626.jpg,COIN_0116,IMG_0626,obverse,Switzerland,rappen,10,,SWITZERLAND_10_RAPPEN,cupronickel,round,action-cam,SWISS10
+IMG_0628.jpg,COIN_0116,IMG_0628,reverse,Switzerland,rappen,10,,SWITZERLAND_10_RAPPEN,cupronickel,round,action-cam,SWISS10
+IMG_0650.jpg,COIN_0122,IMG_0650,obverse,Thailand,baht,1,,THAILAND_1_BAHT,cupronickel-clad steel,round,action-cam,THAI
+IMG_0652.jpg,COIN_0122,IMG_0652,reverse,Thailand,baht,1,,THAILAND_1_BAHT,cupronickel-clad steel,round,action-cam,THAI
+IMG_0653.jpg,COIN_0122,IMG_0653,reverse,Thailand,baht,1,,THAILAND_1_BAHT,cupronickel-clad steel,round,action-cam,THAI
+IMG_0658.jpg,COIN_0124,IMG_0658,obverse,Euro area,euro cent,20,,EURO_AREA_20_EURO_CENT,nordic gold,spanish flower,action-cam,EURO20
+IMG_0659.jpg,COIN_0124,IMG_0659,obverse,Euro area,euro cent,20,,EURO_AREA_20_EURO_CENT,nordic gold,spanish flower,action-cam,EURO20
+IMG_0660.jpg,COIN_0124,IMG_0660,reverse,Euro area,euro cent,20,,EURO_AREA_20_EURO_CENT,nordic gold,spanish flower,action-cam,EURO20
+IMG_0661.jpg,COIN_0124,IMG_0661,reverse,Euro area,euro cent,20,,EURO_AREA_20_EURO_CENT,nordic gold,spanish flower,action-cam,EURO20
+IMG_0666.jpg,COIN_0126,IMG_0666,obverse,Thailand,baht,1,,THAILAND_1_BAHT,cupronickel-clad steel,round,action-cam,THAI
+IMG_0668.jpg,COIN_0126,IMG_0668,reverse,Thailand,baht,1,,THAILAND_1_BAHT,cupronickel-clad steel,round,action-cam,THAI
+IMG_0669.jpg,COIN_0126,IMG_0669,reverse,Thailand,baht,1,,THAILAND_1_BAHT,cupronickel-clad steel,round,action-cam,THAI
+IMG_0739.jpg,COIN_0155,IMG_0739,obverse,Italy,euro cent,10,2002,ITALY_10_EURO_CENT,nordic gold,round,nubia,EURO20
+IMG_0740.jpg,COIN_0155,IMG_0740,reverse,Italy,euro cent,10,2002,ITALY_10_EURO_CENT,nordic gold,round,nubia,EURO20
+IMG_0741.jpg,COIN_0156,IMG_0741,obverse,Italy,euro cent,10,2002,ITALY_10_EURO_CENT,nordic gold,round,samsung-note,EURO20
+IMG_0742.jpg,COIN_0156,IMG_0742,reverse,Italy,euro cent,10,2002,ITALY_10_EURO_CENT,nordic gold,round,samsung-note,EURO20
+IMG_0743.jpg,COIN_0157,IMG_0743,obverse,Euro area,euro cent,20,,EURO_AREA_20_EURO_CENT,nordic gold,spanish flower,samsung-note,EURO20
+IMG_0744.jpg,COIN_0157,IMG_0744,reverse,Euro area,euro cent,20,,EURO_AREA_20_EURO_CENT,nordic gold,spanish flower,samsung-note,EURO20
+IMG_0745.jpg,COIN_0158,IMG_0745,obverse,Italy,euro cent,20,2002,ITALY_20_EURO_CENT,nordic gold,spanish flower,samsung-note,EURO20
+IMG_0746.jpg,COIN_0158,IMG_0746,obverse,Italy,euro cent,20,2002,ITALY_20_EURO_CENT,nordic gold,spanish flower,samsung-note,EURO20
+IMG_0747.jpg,COIN_0158,IMG_0747,reverse,Italy,euro cent,20,2002,ITALY_20_EURO_CENT,nordic gold,spanish flower,samsung-note,EURO20
+IMG_0801.jpg,COIN_0186,IMG_0801,obverse,Malaysia,sen,20,2009,MALAYSIA_20_SEN,cupronickel,round,nubia,MY20
+IMG_0802.jpg,COIN_0186,IMG_0802,reverse,Malaysia,sen,20,2009,MALAYSIA_20_SEN,cupronickel,round,nubia,MY20
+IMG_0803.jpg,COIN_0187,IMG_0803,obverse,Malaysia,sen,20,2007,MALAYSIA_20_SEN,cupronickel,round,nubia,MY20
+IMG_0804.jpg,COIN_0187,IMG_0804,reverse,Malaysia,sen,20,2007,MALAYSIA_20_SEN,cupronickel,round,nubia,MY20
+IMG_0805.jpg,COIN_0187,IMG_0805,obverse,Malaysia,sen,20,2007,MALAYSIA_20_SEN,cupronickel,round,samsung-note,MY20
+IMG_0806.jpg,COIN_0187,IMG_0806,reverse,Malaysia,sen,20,2007,MALAYSIA_20_SEN,cupronickel,round,samsung-note,MY20
+IMG_0807.jpg,COIN_0186,IMG_0807,obverse,Malaysia,sen,20,2009,MALAYSIA_20_SEN,cupronickel,round,samsung-note,MY20
+IMG_0808.jpg,COIN_0186,IMG_0808,reverse,Malaysia,sen,20,2009,MALAYSIA_20_SEN,cupronickel,round,samsung-note,MY20
+IMG_0886.jpg,COIN_0229,IMG_0886,obverse,Switzerland,rappen,10,1970,SWITZERLAND_10_RAPPEN,cupronickel,round,nubia,SWISS10
+IMG_0887.jpg,COIN_0229,IMG_0887,reverse,Switzerland,rappen,10,1970,SWITZERLAND_10_RAPPEN,cupronickel,round,nubia,SWISS10
+IMG_0888.jpg,COIN_0230,IMG_0888,obverse,Switzerland,rappen,10,2002,SWITZERLAND_10_RAPPEN,cupronickel,round,nubia,SWISS10
+IMG_0889.jpg,COIN_0230,IMG_0889,reverse,Switzerland,rappen,10,2002,SWITZERLAND_10_RAPPEN,cupronickel,round,nubia,SWISS10
+IMG_0890.jpg,COIN_0230,IMG_0890,obverse,Switzerland,rappen,10,2002,SWITZERLAND_10_RAPPEN,cupronickel,round,samsung-note,SWISS10
+IMG_0891.jpg,COIN_0230,IMG_0891,reverse,Switzerland,rappen,10,2002,SWITZERLAND_10_RAPPEN,cupronickel,round,samsung-note,SWISS10
+IMG_0892.jpg,COIN_0229,IMG_0892,obverse,Switzerland,rappen,10,1970,SWITZERLAND_10_RAPPEN,cupronickel,round,samsung-note,SWISS10
+IMG_0893.jpg,COIN_0229,IMG_0893,reverse,Switzerland,rappen,10,1970,SWITZERLAND_10_RAPPEN,cupronickel,round,samsung-note,SWISS10
+IMG_0900.jpg,COIN_0236,IMG_0900,obverse,Thailand,baht,1,2002,THAILAND_1_BAHT,cupronickel-clad steel,round,nubia,THAI
+IMG_0901.jpg,COIN_0236,IMG_0901,reverse,Thailand,baht,1,2002,THAILAND_1_BAHT,cupronickel-clad steel,round,nubia,THAI
+IMG_0902.jpg,COIN_0237,IMG_0902,obverse,Thailand,baht,1,,THAILAND_1_BAHT,cupronickel-clad steel,round,nubia,THAI
+IMG_0903.jpg,COIN_0237,IMG_0903,reverse,Thailand,baht,1,,THAILAND_1_BAHT,cupronickel-clad steel,round,nubia,THAI
+IMG_0904.jpg,COIN_0238,IMG_0904,obverse,Thailand,baht,1,2003,THAILAND_1_BAHT,cupronickel-clad steel,round,nubia,THAI
+IMG_0905.jpg,COIN_0238,IMG_0905,reverse,Thailand,baht,1,2003,THAILAND_1_BAHT,cupronickel-clad steel,round,nubia,THAI
+IMG_0906.jpg,COIN_0239,IMG_0906,obverse,Thailand,baht,1,1993,THAILAND_1_BAHT,cupronickel-clad steel,round,nubia,THAI
+IMG_0907.jpg,COIN_0239,IMG_0907,reverse,Thailand,baht,1,1993,THAILAND_1_BAHT,cupronickel-clad steel,round,nubia,THAI
+IMG_0908.jpg,COIN_0240,IMG_0908,obverse,Thailand,baht,1,1992,THAILAND_1_BAHT,cupronickel-clad steel,round,nubia,THAI
+IMG_0909.jpg,COIN_0240,IMG_0909,reverse,Thailand,baht,1,1992,THAILAND_1_BAHT,cupronickel-clad steel,round,nubia,THAI
+IMG_0910.jpg,COIN_0241,IMG_0910,obverse,Thailand,baht,1,,THAILAND_1_BAHT,cupronickel-clad steel,round,samsung-note,THAI
+IMG_0911.jpg,COIN_0241,IMG_0911,reverse,Thailand,baht,1,,THAILAND_1_BAHT,cupronickel-clad steel,round,samsung-note,THAI
+IMG_0912.jpg,COIN_0242,IMG_0912,obverse,Thailand,baht,1,,THAILAND_1_BAHT,cupronickel-clad steel,round,samsung-note,THAI
+IMG_0913.jpg,COIN_0242,IMG_0913,reverse,Thailand,baht,1,,THAILAND_1_BAHT,cupronickel-clad steel,round,samsung-note,THAI
+IMG_0914.jpg,COIN_0243,IMG_0914,obverse,Thailand,baht,1,,THAILAND_1_BAHT,cupronickel-clad steel,round,samsung-note,THAI
+IMG_0915.jpg,COIN_0243,IMG_0915,reverse,Thailand,baht,1,,THAILAND_1_BAHT,cupronickel-clad steel,round,samsung-note,THAI
+IMG_0916.jpg,COIN_0244,IMG_0916,obverse,Thailand,baht,1,1997,THAILAND_1_BAHT,cupronickel-clad steel,round,samsung-note,THAI
+IMG_0917.jpg,COIN_0244,IMG_0917,reverse,Thailand,baht,1,1997,THAILAND_1_BAHT,cupronickel-clad steel,round,samsung-note,THAI
+IMG_0918.jpg,COIN_0245,IMG_0918,obverse,Thailand,baht,1,,THAILAND_1_BAHT,cupronickel-clad steel,round,samsung-note,THAI
+IMG_0919.jpg,COIN_0245,IMG_0919,reverse,Thailand,baht,1,,THAILAND_1_BAHT,cupronickel-clad steel,round,samsung-note,THAI
+IMG_0920.jpg,COIN_0246,IMG_0920,obverse,Thailand,baht,1,1993,THAILAND_1_BAHT,cupronickel-clad steel,round,samsung-note,THAI
+IMG_0921.jpg,COIN_0246,IMG_0921,reverse,Thailand,baht,1,1993,THAILAND_1_BAHT,cupronickel-clad steel,round,samsung-note,THAI

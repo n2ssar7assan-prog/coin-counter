@@ -1,0 +1,16 @@
+﻿split,stage,expected,valid,missing,unreadable,status
+train,gray,615,615,0,0,PASS
+train,flattened,615,615,0,0,PASS
+train,smoothed,615,615,0,0,PASS
+train,mask,615,615,0,0,PASS
+train,cleaned_mask,615,615,0,0,PASS
+validation,gray,114,114,0,0,PASS
+validation,flattened,114,114,0,0,PASS
+validation,smoothed,114,114,0,0,PASS
+validation,mask,114,114,0,0,PASS
+validation,cleaned_mask,114,114,0,0,PASS
+test,gray,136,136,0,0,PASS
+test,flattened,136,136,0,0,PASS
+test,smoothed,136,136,0,0,PASS
+test,mask,136,136,0,0,PASS
+test,cleaned_mask,136,136,0,0,PASS

@@ -1,0 +1,8 @@
+variant,exact,images,mae,accuracy
+full pipeline,15,15,0.0,1.0
+no distance-transform split,12,15,0.3333333333333333,0.9456521739130435
+no illumination flattening,7,15,1.9333333333333333,0.6847826086956521
+no morphology,8,15,1.0,0.8369565217391304
+fixed threshold 120,12,15,0.4,0.9347826086956522
+adaptive threshold,8,15,2.6666666666666665,0.5652173913043479
+no shape filters (area only),13,15,0.2,0.967391304347826

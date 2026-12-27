@@ -1,0 +1,18 @@
+Coin Detection and Counting System - test set ground truth
+Each line: <file> | true number of coins | what the image tests
+
+test_01_single_coin.png | 1 | One coin, even lighting, plain paper: the simplest case.
+test_02_two_separated.png | 2 | Two separated coins on a left-to-right lighting gradient.
+test_03_grid_nine.png | 9 | Nine coins in a 3x3 grid on a dark desk mat: many well-separated objects.
+test_04_row_five.png | 5 | Five coins in a straight row on wood, uneven lighting, shot at a slight camera angle.
+test_05_scatter_seven.png | 7 | Seven randomly scattered coins on fabric under a spotlight.
+test_06_touching_pair.png | 2 | Two coins almost touching (about 1 px gap): the mask merges them into one blob.
+test_07_touching_row_six.png | 6 | Six coins in a tight row, each 1-3 px from its neighbour: one long merged blob.
+test_08_overlapping_pair.png | 2 | Two coins genuinely overlapping (about 20 px of a 40 px radius), polished metal under harsh side light.
+test_09_overlapping_chain.png | 3 | Three heavily overlapping coins in a chain on a dark mat, low light.
+test_10_cluster_twelve.png | 12 | Twelve coins in a loose cluster on fabric, several pairs almost touching.
+test_11_grid_fifteen.png | 15 | Fifteen coins in a 5x3 grid: the largest count in the set.
+test_12_four_large.png | 4 | Four large coins on a tiled surface, strong brightness gradient, slight camera angle.
+test_13_six_dim.png | 6 | Six coins in dim light on a dark mat: low contrast, soft focus, heavy sensor noise.
+test_14_spotlight_eight.png | 8 | Eight coins in a ring under a narrow spotlight on wood, slight camera angle.
+test_15_mixed_ten.png | 10 | Ten mixed-size coins, one overlapping pair, on fabric under harsh side light.

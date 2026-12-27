@@ -1,0 +1,16 @@
+image,method,truth,predicted,error,absolute_error,exact
+test_01_single_coin.png,contour,0,1,1,1,0
+test_02_two_separated.png,contour,0,2,2,2,0
+test_03_grid_nine.png,contour,0,9,9,9,0
+test_04_row_five.png,contour,0,5,5,5,0
+test_05_scatter_seven.png,contour,0,7,7,7,0
+test_06_touching_pair.png,contour,0,2,2,2,0
+test_07_touching_row_six.png,contour,0,6,6,6,0
+test_08_overlapping_pair.png,contour,0,2,2,2,0
+test_09_overlapping_chain.png,contour,0,3,3,3,0
+test_10_cluster_twelve.png,contour,0,12,12,12,0
+test_11_grid_fifteen.png,contour,0,15,15,15,0
+test_12_four_large.png,contour,0,4,4,4,0
+test_13_six_dim.png,contour,0,6,6,6,0
+test_14_spotlight_eight.png,contour,0,8,8,8,0
+test_15_mixed_ten.png,contour,0,10,10,10,0

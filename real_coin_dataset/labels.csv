@@ -1,0 +1,59 @@
+label_id,coin_type,country,currency,denomination,n_coins,n_images
+0,AUSTRALIA_50_CENT,Australia,cent,50,1,9
+1,BANGLADESH_10_POISHA,Bangladesh,poisha,10,4,15
+2,BANGLADESH_1_TAKA,Bangladesh,taka,1,3,24
+3,BANGLADESH_25_POISHA,Bangladesh,poisha,25,10,28
+4,BANGLADESH_2_TAKA,Bangladesh,taka,2,2,17
+5,BANGLADESH_50_POISHA,Bangladesh,poisha,50,13,40
+6,BANGLADESH_5_POISHA,Bangladesh,poisha,5,4,10
+7,BANGLADESH_5_TAKA,Bangladesh,taka,5,1,8
+8,EURO_AREA_20_EURO_CENT,Euro area,euro cent,20,2,6
+9,HONG_KONG_1_DOLLAR,Hong Kong,dollar,1,5,20
+10,HONG_KONG_5_DOLLAR,Hong Kong,dollar,5,4,16
+11,INDIA_10_RUPEE,India,rupee,10,1,8
+12,INDIA_1_RUPEE,India,rupee,1,7,32
+13,INDIA_25_PAISE,India,paise,25,1,2
+14,INDIA_2_RUPEE,India,rupee,2,5,24
+15,INDIA_50_PAISE,India,paise,50,1,7
+16,INDIA_5_PAISE,India,paise,5,2,4
+17,INDIA_5_RUPEE,India,rupee,5,1,8
+18,ITALY_10_EURO_CENT,Italy,euro cent,10,2,4
+19,ITALY_1_EURO_CENT,Italy,euro cent,1,1,4
+20,ITALY_20_EURO_CENT,Italy,euro cent,20,4,13
+21,ITALY_5_EURO_CENT,Italy,euro cent,5,1,8
+22,JAPAN_10_YEN,Japan,yen,10,3,12
+23,JAPAN_1_YEN,Japan,yen,1,6,16
+24,KUWAIT_10_FILS,Kuwait,fils,10,11,30
+25,MALAYSIA_10_SEN,Malaysia,sen,10,1,8
+26,MALAYSIA_20_SEN,Malaysia,sen,20,9,38
+27,MALAYSIA_50_SEN,Malaysia,sen,50,2,16
+28,PAKISTAN_1-2_RUPEE,Pakistan,rupee,1/2,1,4
+29,PAKISTAN_1-4_RUPEE,Pakistan,rupee,1/4,6,15
+30,PAKISTAN_10_PAISA,Pakistan,paisa,10,16,42
+31,PAKISTAN_1_RUPEE,Pakistan,rupee,1,1,8
+32,PAKISTAN_2_PAISA,Pakistan,paisa,2,1,6
+33,PAKISTAN_50_PAISA,Pakistan,paisa,50,2,4
+34,PHILIPPINES_25_SENTIMO,Philippines,sentimo,25,1,4
+35,SAUDI_ARABIA_1_RIYAL,Saudi Arabia,riyal,1,1,4
+36,SAUDI_ARABIA_25_HALALA,Saudi Arabia,halala,25,13,35
+37,SAUDI_ARABIA_2_RIYAL,Saudi Arabia,riyal,2,6,15
+38,SAUDI_ARABIA_50_HALALA,Saudi Arabia,halala,50,13,46
+39,SAUDI_ARABIA_5_HALALA,Saudi Arabia,halala,5,1,7
+40,SINGAPORE_10_CENT,Singapore,cent,10,5,14
+41,SINGAPORE_1_DOLLAR,Singapore,dollar,1,6,17
+42,SINGAPORE_20_CENT,Singapore,cent,20,1,4
+43,SINGAPORE_5_CENT,Singapore,cent,5,1,2
+44,SOUTH_AFRICA_10_CENT,South Africa,cent,10,1,7
+45,SOUTH_AFRICA_5_RAND,South Africa,rand,5,1,8
+46,SOUTH_KOREA_100_WON,South Korea,won,100,1,8
+47,SOUTH_KOREA_500_WON,South Korea,won,500,2,16
+48,SWITZERLAND_10_RAPPEN,Switzerland,rappen,10,4,14
+49,SWITZERLAND_5_RAPPEN,Switzerland,rappen,5,3,8
+50,THAILAND_1_BAHT,Thailand,baht,1,16,41
+51,THAILAND_5_BAHT,Thailand,baht,5,1,8
+52,UNITED_ARAB_EMIRATES_1_DIRHAM,United Arab Emirates,dirham,1,3,15
+53,UNITED_KINGDOM_1_POUND,United Kingdom,pound,1,1,8
+54,UNITED_STATES_10_CENT,United States,cent,10,1,5
+55,UNITED_STATES_1_CENT,United States,cent,1,7,26
+56,UNITED_STATES_25_CENT,United States,cent,25,7,32
+57,UNITED_STATES_5_CENT,United States,cent,5,5,15
